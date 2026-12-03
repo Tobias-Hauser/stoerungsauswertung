@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Störungsauswertung · MechatronikerDev</title>
+<meta name="description" content="Störungen erfassen und auswerten: MTBF, MTTR, Verfügbarkeit, Pareto nach Ursache und Anlage, OEE-Rechner.">
+<meta name="theme-color" content="#16191d">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/gemeinsam/werkzeug.css?v=7">
+</head>
+<body>
+<header class="kopf">
+  <div class="rahmen kopf-innen">
+    <div>
+      <p class="kennung">Instandhaltung · Kennzahlen nach DIN EN 13306</p>
+      <h1>Störungsauswertung</h1>
+      <p class="unter" id="untertitel">Störungen erfassen, MTBF, MTTR und Verfügbarkeit automatisch auswerten</p>
+    </div>
+    <nav id="nav" class="modul-nav" hidden>
+      <a href="#" data-view="auswertung">Auswertung</a>
+      <a href="#liste" data-view="liste">Störungen</a>
+      <a href="#neu" data-view="neu" data-recht="stoerung">+ Störung</a>
+      <a href="#oee" data-view="oee">OEE</a>
+    </nav>
+  </div>
+</header>
+<main class="rahmen" id="inhalt"></main>
+<footer class="rahmen fuss">
+  <p>MTBF = Betriebszeit ohne Stillstand geteilt durch Anzahl der Ausfälle. MTTR = Stillstandszeit geteilt durch Anzahl der Ausfälle. Verfügbarkeit = MTBF / (MTBF + MTTR). OEE = Verfügbarkeit × Leistung × Qualität. Begriffe nach DIN EN 13306.</p>
+</footer>
+<script src="/gemeinsam/werkzeug.js?v=2"></script>
+<script src="app.js?v=3"></script>
+</body>
+</html>
